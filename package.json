@@ -3,7 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "description": "Fathom — a bioluminescent deep-sea maze chase that runs entirely in the browser.",
+  "scripts": {
+    "dev": "mkdir -p public && cp -r assets public/assets 2>/dev/null; vite",
+    "build": "mkdir -p public && cp -r assets public/assets 2>/dev/null; vite build",
+    "preview": "vite preview"
+  },
   "devDependencies": {
-    "playwright": "1.61.0"
+    "playwright": "1.61.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.1.3"
   }
 }

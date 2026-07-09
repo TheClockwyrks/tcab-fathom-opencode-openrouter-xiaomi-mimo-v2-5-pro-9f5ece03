@@ -7,6 +7,9 @@ dist/
 build/
 out/
 
+# Public assets (copied from assets/ during build).
+public/
+
 # Playwright verification scratch.
 test-results/
 playwright-report/
